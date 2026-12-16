@@ -56,6 +56,26 @@
   "map": "https://url2og.com/?url=https%3A%2F%2Fnomads.com%2F%40curtis%3Fmap_only%3Dtrue&width=1200&height=600&wait_until_dom=true&cachebuster=dark1-2026-12",
   "trips": [
     {
+      "epoch_start": 1798502400,
+      "epoch_end": 1802822400,
+      "date_start": "2026-12-29",
+      "date_end": "2027-02-17",
+      "length": "2 months",
+      "epoch_duration": 4320000,
+      "place": "Bangkok",
+      "place_slug": "bangkok",
+      "place_long_slug": null,
+      "place_url": "/bangkok-thailand",
+      "place_photo": "https://resizeapi.com/resize-cgi/image/format=auto,fit=cover,width=100,height=100/https://nomads.com/assets/img/places/bangkok-thailand.jpg?1705449619",
+      "state": "",
+      "country": "Thailand",
+      "country_code": "TH",
+      "country_slug": "thailand",
+      "latitude": 13.7566968,
+      "longitude": 100.5019493,
+      "trip_id": "1797328368a904c763b93407c6d929711d8d1b4226c6f9c453"
+    },
+    {
       "epoch_start": 1797897600,
       "epoch_end": 1798329600,
       "date_start": "2026-12-22",
@@ -3715,7 +3735,7 @@
     "osaka-japan": 1
   },
   "longest_stays": {
-    "bangkok-thailand": 908,
+    "bangkok-thailand": 910,
     "new-york-city-ny-united-states": 586,
     "vancouver-canada": 85,
     "playa-del-carmen-mexico": 79,
