@@ -71942,5 +71942,29 @@
     "venue_lat": 13.7324743,
     "venue_lng": 100.5681763,
     "venue_img": "https://ss3.4sqi.net/img/categories_v2/nightlife/pub_bg_512.png"
+  },
+  {
+    "checkin_id": 1621785557,
+    "checkin_comment": "",
+    "rating_score": 4,
+    "created_at": "Tue, 15 Dec 2026 10:14:47 +0000",
+    "beer_id": 7020918,
+    "beer_name": "Losing Grip (2026)",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7020918_de465_sm.jpeg",
+    "beer_style": "IPA - American",
+    "beer_abv": 6.5,
+    "brewery_id": 330375,
+    "brewery_name": "Badlands Brewing Company",
+    "brewery_label": "https://assets.untappd.com/site/brewery_logos/brewery-330375_ead90.jpeg",
+    "brewery_country": "Canada",
+    "brewery_city": "Caledon",
+    "brewery_state": "ON",
+    "venue_name": "Hair Of The Dog",
+    "venue_city": "ปทุมวัน",
+    "venue_country": "ประเทศไทย",
+    "venue_state": "กรุงเทพมหานคร",
+    "venue_lat": 13.7418737,
+    "venue_lng": 100.5491791,
+    "venue_img": "https://ss3.4sqi.net/img/categories_v2/nightlife/pub_bg_512.png"
   }
 ]
